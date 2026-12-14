@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "pulsehud",
+  "version": "${version}",
+  "name": "PulseHUD",
+  "description": "Toza va zamonaviy HUD: FPS, ping, CPS, koordinata, keystrokes va armor.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["uz.pulsehud.PulseHudClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.10",
+    "fabric-api": "*"
+  }
+}
